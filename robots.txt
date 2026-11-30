@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://interlockmusicgroup.github.io/sitemap.xml
